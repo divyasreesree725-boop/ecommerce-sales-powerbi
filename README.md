@@ -26,14 +26,14 @@ The goal of this project is to turn raw e-commerce data (customers, orders, orde
 
 ## 🗂️ Dataset
 
-Four cleaned CSV files are loaded into Power BI:
+Four CSV files are loaded into Power BI:
 
 | File | Table | Key columns |
 |------|-------|-------------|
-| `customers_cleaned.csv` | Customers | customer_id, customer_name, city, country, signup_date |
-| `orders_cleaned.csv` | orders | order_id, customer_id, order_date, status, payment_method |
-| `order_items_cleaned.csv` | order_items | order_item, order_id, product_id, quantity, unit_price |
-| `products_cleaned.csv` | products | product_id, product_name, category, price, stock |
+| `customers.csv` | Customers | customer_id, customer_name, city, country, signup_date |
+| `orders.csv` | orders | order_id, customer_id, order_date, status, payment_method |
+| `order_items.csv` | order_items | order_item, order_id, product_id, quantity, unit_price |
+| `products.csv` | products | product_id, product_name, category, price, stock |
 
 Additional calculated fields: `Order Value` (order_items), `Customer Type` and `Customer Tenure (Months)` (Customers), `Product Stock Status` (products), and a `DateTable` (Year, Month, Quarter, YearMonth).
 
@@ -74,7 +74,7 @@ Revenue Growth %     = DIVIDE([Total Revenue] - [Revenue Previous Period], [Reve
 Customer Repeat Rate % = DIVIDE([Repeat Customers], [Total Customers])
 ```
 
-See the full list of all 20 measures in [`docs/dax_measures.md`](docs/dax_measures.md).
+The report contains 20 DAX measures in total, covering KPIs, ratios, time intelligence and ranking.
 
 ## 🔍 Key Insights
 
@@ -90,31 +90,31 @@ See the full list of all 20 measures in [`docs/dax_measures.md`](docs/dax_measur
 ## 🖼️ Dashboard Screenshots
 
 ### 1. Basic Analysis
-![Basic Analysis](images/01_basic_analysis.png)
+![Basic Analysis](Basic%20Analysis.png)
 
 ### 2. Sales Dashboard
-![Sales Dashboard](images/02_sales_dashboard.png)
+![Sales Dashboard](Sales%20Dashboard.png)
 
 ### 3. Customer Analysis Dashboard
-![Customer Analysis Dashboard](images/03_customer_analysis.png)
+![Customer Analysis Dashboard](Customer%20Analysis%20Dashboard.png)
 
 ### 4. Product & Category Dashboard
-![Product & Category Dashboard](images/04_product_category.png)
+![Product & Category Dashboard](Product%20%26%20Category%20Dashboard.png)
 
 ### 5. Orders & Payment Dashboard
-![Orders & Payment Dashboard](images/05_orders_payment.png)
+![Orders & Payment Dashboard](Orders%20%26%20Payment%20Dashboard.png)
 
 ### 6. Revenue by Customer Segment
-![Revenue by Customer Segment](images/06_revenue_by_segment.png)
+![Revenue by Customer Segment](Revenue%20by%20Customer%20Segment.png)
 
 ### 7. Executive Summary Dashboard
-![Executive Summary Dashboard](images/07_executive_summary.png)
+![Executive Summary Dashboard](Executive%20Summary%20Dashboard.png)
 
 ## ▶️ How to Open the Project
 
-1. Clone the repo: `git clone https://github.com/divyasreesree725-boop/ecommerce-sales-powerbi.git`
-2. Open `dashboard/ecommerce_sales_dashboard.pbix` in **Power BI Desktop**.
-3. If Power BI shows a data-source error, go to **Home → Transform data → Data source settings → Change Source** and point each query to the matching CSV in `data/cleaned/`.
+1. Download or clone this repo: `git clone https://github.com/divyasreesree725-boop/ecommerce-sales-powerbi.git`
+2. Open `project -01.pbix` in **Power BI Desktop**.
+3. If Power BI shows a data-source error, go to **Home → Transform data → Data source settings → Change Source** and point each query to the matching CSV (`customers.csv`, `orders.csv`, `order_items.csv`, `products.csv`) saved on your computer.
 4. Click **Refresh**.
 
 ## 📁 Repository Structure
@@ -122,15 +122,12 @@ See the full list of all 20 measures in [`docs/dax_measures.md`](docs/dax_measur
 ```
 ecommerce-sales-powerbi/
 ├── README.md
-├── .gitignore
-├── dashboard/
-│   └── ecommerce_sales_dashboard.pbix
-├── data/
-│   ├── raw/                 # original CSVs (if any)
-│   └── cleaned/             # customers_, orders_, order_items_, products_ cleaned CSVs
-├── images/                  # 7 dashboard screenshots (01_ to 07_)
-└── docs/
-    └── dax_measures.md      # all 20 DAX measures
+├── project -01.pbix                  # Power BI report file
+├── customers.csv                     # dataset
+├── orders.csv                        # dataset
+├── order_items.csv                   # dataset
+├── products.csv                      # dataset
+└── *.png                             # 7 dashboard screenshots
 ```
 
 ## 👩‍💻 Author
