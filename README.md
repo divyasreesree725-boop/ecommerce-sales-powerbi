@@ -76,39 +76,68 @@ Customer Repeat Rate % = DIVIDE([Repeat Customers], [Total Customers])
 
 The report contains 20 DAX measures in total, covering KPIs, ratios, time intelligence and ranking.
 
-## 🔍 Key Insights
+## 🔍 Key Insights (Summary)
 
-> _Fill these in from your own dashboard so they match your actual numbers._
+- **Total revenue:** ₹11.62 crore across **500 orders** (AOV about ₹2.32 lakh), from 100 customers and 4,549 units sold
+- **Top category:** Electronics (₹3.85 crore, 33% of revenue), followed by Sports (₹3.32 crore)
+- **Top city:** Mumbai (₹1.88 crore), followed closely by Bengaluru and Chennai
+- **Repeat customer rate:** 95%, with an average of 5 orders per customer
+- **Cancellation rate:** 10.6% of orders; 69.8% of orders were delivered
+- **Most used payment method:** Net Banking (23.6% of orders)
+- **Period covered:** May 2025 to May 2026
 
-- Total revenue: `___` across `___` orders (AOV: `___`)
-- Top category by revenue: `___`
-- Top city by revenue: `___`
-- Repeat customer rate: `___%`
-- Cancellation rate: `___%`
-- Most used payment method: `___`
-
-## 🖼️ Dashboard Screenshots
+## 🖼️ Dashboard Screenshots & Insights
 
 ### 1. Basic Analysis
 ![Basic Analysis](Basic%20Analysis.png)
 
+- 18 KPI cards give a one-page view of the business: ₹11.62 crore revenue, 500 orders, 4,549 units, 100 customers and 50 products sold
+- Delivery rate is 69.8% and cancellation rate is 10.6%
+- Average product price is about ₹25.5K, and stock status is 21 Healthy, 21 Medium and 8 Low Stock products
+
 ### 2. Sales Dashboard
 ![Sales Dashboard](Sales%20Dashboard.png)
+
+- Revenue peaks in April 2026 (₹1.34 crore) and August 2025 (₹1.32 crore), with a third high in October 2025 (₹1.28 crore)
+- Electronics and Sports together bring in about 62% of total revenue
+- The top product by revenue is Eco Similique (₹52.2 lakh)
+- May 2026 looks like a sharp drop because the data only runs to 12 May 2026 (partial month)
 
 ### 3. Customer Analysis Dashboard
 ![Customer Analysis Dashboard](Customer%20Analysis%20Dashboard.png)
 
+- Mumbai (18) and Bengaluru (17) have the most customers; Ahmedabad has the fewest (7)
+- Customers place 5 orders on average, and only 4 of 100 are one-time buyers
+- The top customer, Balveer Bumb, spent ₹31.2 lakh
+
 ### 4. Product & Category Dashboard
 ![Product & Category Dashboard](Product%20%26%20Category%20Dashboard.png)
+
+- Electronics sells the most units (1,466); Sports has the highest average price (about ₹34K) and the second-highest revenue
+- Classic Eius sells the most units (123) but earns far less revenue than the top products because of its lower price
+- 8 products are on Low Stock and none are out of stock
 
 ### 5. Orders & Payment Dashboard
 ![Orders & Payment Dashboard](Orders%20%26%20Payment%20Dashboard.png)
 
+- Order status split: Delivered 69.8%, Pending 14.2%, Cancelled 10.6%, Returned 5.4%
+- Payment mix: Net Banking 23.6%, Debit Card 21.8%, Cash on Delivery 20.6%, Credit Card 18%, UPI 16%
+- Cash on Delivery has the highest cancellation rate (14.6%) and UPI the lowest (6.2%)
+- Orders peaked in August 2025 with 62 orders
+
 ### 6. Revenue by Customer Segment
 ![Revenue by Customer Segment](Revenue%20by%20Customer%20Segment.png)
 
+- 29 High-Value customers (repeat buyers spending ₹15 lakh or more) bring in 48% of revenue
+- 66 Repeat customers bring in 51%, so repeat buyers drive almost all sales
+- One-time customers (4) add only 0.5% of revenue
+
 ### 7. Executive Summary Dashboard
 ![Executive Summary Dashboard](Executive%20Summary%20Dashboard.png)
+
+- Headline KPIs: ₹11.62 crore revenue, 500 orders, 95% repeat rate, 10.6% cancellation rate
+- Electronics is the top category by revenue
+- The top 3 cities (Mumbai, Bengaluru, Chennai) make up about 47% of revenue
 
 ## ▶️ How to Open the Project
 
